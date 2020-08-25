@@ -3,7 +3,7 @@
         
 
         IWebDriver driver = new ChromeDriver();
-        driver.Navigate().GoToUrl("https://moto.qa.vinsolutions.com/CarDashboard/ploader.aspx? 
+        driver.Navigate().GoToUrl("https://SomethingSomething.com) 
         TargetControl=AdminControls/DealerSP.ascx&SelectedTab=t_Admin");
         driver.Manage().Window.Maximize();
         driver.FindElement(By.Id("username")).SendKeys("dlchezem");
