@@ -1,4 +1,5 @@
 **Select a set of data or IDs** 
+
 select * from  GlobalCustomerVehicle where GlobalCustomerVehicleID in (2499937,2498819,56, 12808581)
 
 **Select data with organized table headers**
