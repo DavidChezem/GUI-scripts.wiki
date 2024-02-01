@@ -38,6 +38,11 @@ _Where [AutoIncentiveID] = 253586_
 _update VinManager.dbo.GlobalCustomerVehicle set FinanceType = 'F' WHERE GlobalCustomerVehicleId = 79396453_
 
 
+**Query with a Top 500 return data**
+
+_select top 500 * from GlobalCustomerVehicle where GlobalCustomerVehicleID =  982734779_ 
+
+
 
 
 
