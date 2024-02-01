@@ -2,7 +2,7 @@
 
 _select * from  GlobalCustomerVehicle where GlobalCustomerVehicleID in (2499937,2498819,56, 12808581)_
 
-**Select data with organized table headers**
+**Select data with specified column header order**
 
 _select DealerID, EquityMiningEnabled, EquityMiningStartedUTC,EquityMiningLastRanUtc, LastEditByUserID, LastUpdatedUTC_
 _from DealerILMSetting_
@@ -14,7 +14,7 @@ _and dealerID in (2812 )_
 _order by DealerID desc _
 
 
-**Inner join example**
+**Inner join example with specified column order**
 
 select dis.DealerID, d.ILMEnabled, EquityMiningStartedUTC,EquityMiningLastRanUtc, dis.LastEditByUserID, dis.LastUpdatedUTC
 FROM Dealer d WITH (NOLOCK) 
