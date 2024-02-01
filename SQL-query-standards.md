@@ -1,17 +1,33 @@
 **Select a set of data or IDs** 
 
-select * from  GlobalCustomerVehicle where GlobalCustomerVehicleID in (2499937,2498819,56, 12808581)
+_select * from  GlobalCustomerVehicle where GlobalCustomerVehicleID in (2499937,2498819,56, 12808581)_
 
 **Select data with organized table headers**
 
-select DealerID, EquityMiningEnabled, EquityMiningStartedUTC,EquityMiningLastRanUtc, LastEditByUserID, LastUpdatedUTC
-from DealerILMSetting
+_select DealerID, EquityMiningEnabled, EquityMiningStartedUTC,EquityMiningLastRanUtc, LastEditByUserID, LastUpdatedUTC_
+_from DealerILMSetting_
 
-where EquityMiningStartedUTC is not null 
+_where EquityMiningStartedUTC is not null _
 
-and dealerID in (2812 )
+_and dealerID in (2812 )_
 
-order by DealerID desc 
+_order by DealerID desc _
+
+
+**Inner join example**
+
+select dis.DealerID, d.ILMEnabled, EquityMiningStartedUTC,EquityMiningLastRanUtc, dis.LastEditByUserID, dis.LastUpdatedUTC
+FROM Dealer d WITH (NOLOCK) 
+
+INNER JOIN DealerILMSetting dis WITH (NOLOCK) 
+
+ ON d.DealerID = dis.DealerID
+
+order by ILMEnabled
+
+
+
+
 
 
 
