@@ -33,6 +33,13 @@ _Select * from [dbo].[AutoIncentives_ClosedRebates] With (nolock)_
 _Where [AutoIncentiveID] = 253586_
 
 
+**Update query**
+
+_update VinManager.dbo.GlobalCustomerVehicle set FinanceType = 'F' WHERE GlobalCustomerVehicleId = 79396453_
+
+
+
+
 
 
 
