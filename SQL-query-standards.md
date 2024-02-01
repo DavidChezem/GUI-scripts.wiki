@@ -26,6 +26,13 @@ INNER JOIN DealerILMSetting dis WITH (NOLOCK)
 order by ILMEnabled
 
 
+**Query with no lock**
+
+_Select * from [dbo].[AutoIncentives_ClosedRebates] With (nolock)_
+
+_Where [AutoIncentiveID] = 253586_
+
+
 
 
 
