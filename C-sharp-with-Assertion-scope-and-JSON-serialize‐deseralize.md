@@ -1,5 +1,4 @@
 
-
 namespace Vin.AutomatedOffers.IntegrationTests.Workflow.PublishOffer
 {
     [TestFixture]
