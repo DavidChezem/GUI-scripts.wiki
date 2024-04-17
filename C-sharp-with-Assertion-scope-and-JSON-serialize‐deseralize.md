@@ -1,14 +1,4 @@
-using System;
-using Flurl;
-using System.Net.Http;
-using System.Text;
-using System.Threading.Tasks;
-using FluentAssertions;
-using FluentAssertions.Execution;
-using Newtonsoft.Json;
-using NUnit.Framework;
-using Vin.AutomatedOffers.Api.Contracts;
-using Vin.AutomatedOffers.IntegrationTests.Constants;
+
 
 namespace Vin.AutomatedOffers.IntegrationTests.Workflow.PublishOffer
 {
